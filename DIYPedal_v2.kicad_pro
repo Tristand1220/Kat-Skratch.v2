@@ -665,7 +665,7 @@
         "uuid": "ead8f530-b67d-4b40-a458-ec37adef4c58"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-12,A1-2,C1-5,D1,H1,J1-12,R1-2,U1-3",
+    "used_designators": "#FLG1-2,#PWR1-28,A1-2,C1-6,C8-10,C12-14,C16,D1,H1,J1-12,R1-3,R5-12,R14,R16,U1-5",
     "variants": []
   },
   "sheets": [
@@ -680,6 +680,10 @@
     [
       "1deb0fb9-e00d-4bb0-a294-d17d703b3f9d",
       "Audio_Input_Buffer"
+    ],
+    [
+      "c5848874-c6f4-45a7-a95d-9bcfdcda472a",
+      "Audio Output Buffer"
     ]
   ],
   "text_variables": {},

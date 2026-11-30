@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "ead8f530-b67d-4b40-a458-ec37adef4c58")
 	(paper "A4")
+	(title_block
+		(title "Kat Skratch")
+		(date "2026-11-30")
+	)
 	(lib_symbols
 		(symbol "Connector:Barrel_Jack_Switch"
 			(pin_names
@@ -3650,6 +3654,17 @@
 		)
 		(uuid "0f0c6a3b-c3df-41b6-802b-b8a8d421037c")
 	)
+	(text "High input impedance\nImpedance changes with frequecny (audio signals)"
+		(exclude_from_sim no)
+		(at 50.8 40.132 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "700035f0-25b0-4668-9147-d99594a57c5e")
+	)
 	(text "Voltage from Power_Jack schematic goes to\nbarrel jack"
 		(exclude_from_sim no)
 		(at 248.158 45.974 0)
@@ -3670,11 +3685,40 @@
 		)
 		(uuid "b0a0faff-5192-44c1-9e07-57fd7b8694bd")
 	)
+	(text "Low output impedance, \nLowers signal impedance \nto reduce impurities\nLess is more when it comes to signal path"
+		(exclude_from_sim no)
+		(at 105.918 24.638 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df94862e-3567-4e0d-8939-ae0862c78306")
+	)
 	(junction
 		(at 99.06 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "00e4c3af-85a6-4063-a553-d5100290b7b7")
+	)
+	(junction
+		(at 165.1 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "109956b8-e73c-4d74-a6dc-2dc462e441a9")
+	)
+	(junction
+		(at 165.1 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13b62de4-f6cb-42ec-b4cc-907bd12468e7")
+	)
+	(junction
+		(at 165.1 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13b9ede4-ece1-4aaa-982c-6ab011f12f2f")
 	)
 	(junction
 		(at 99.06 99.06)
@@ -3695,10 +3739,34 @@
 		(uuid "3393e1e2-3984-4b9e-98b6-8d0419612791")
 	)
 	(junction
+		(at 99.06 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41b98087-092a-4aac-81b4-796d4148db15")
+	)
+	(junction
+		(at 165.1 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80352223-318e-4e98-8aab-9acf0116d92a")
+	)
+	(junction
+		(at 165.1 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c61b271-5ed3-4a2e-9bb3-81d6b196c666")
+	)
+	(junction
 		(at 241.3 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfac101e-0e6a-4774-bf77-6721e5fb3169")
+	)
+	(junction
+		(at 99.06 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d47f7025-ba0e-4005-ac6b-1de3029700af")
 	)
 	(junction
 		(at 99.06 109.22)
@@ -3712,9 +3780,23 @@
 		(color 0 0 0 0)
 		(uuid "ef75d047-00d5-4f58-af51-a4505e3bd011")
 	)
+	(junction
+		(at 99.06 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f80b4626-437d-4008-8547-906e8d0e8348")
+	)
 	(no_connect
 		(at 83.82 109.22)
 		(uuid "199989b4-ce75-4c05-8d28-2f3c62135ee0")
+	)
+	(no_connect
+		(at 83.82 69.85)
+		(uuid "3bb8bb2b-a8fe-4e3e-ad5f-fdbd60de5ac2")
+	)
+	(no_connect
+		(at 177.8 121.92)
+		(uuid "49800f1a-8c24-4f7e-8152-70cf179d68bd")
 	)
 	(no_connect
 		(at 83.82 106.68)
@@ -3723,6 +3805,14 @@
 	(no_connect
 		(at 83.82 104.14)
 		(uuid "874742b4-16a7-4a9f-b90d-255c351e49c8")
+	)
+	(no_connect
+		(at 83.82 67.31)
+		(uuid "a67b5e3f-7a23-4589-ae42-0ac2db67be2b")
+	)
+	(no_connect
+		(at 83.82 88.9)
+		(uuid "acb8e554-abd3-4d9f-8f63-e9961cd3c68c")
 	)
 	(no_connect
 		(at 83.82 99.06)
@@ -3754,6 +3844,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 83.82) (xy 165.1 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc602ed-9c7e-4486-9d7d-ca1705077746")
+	)
+	(wire
+		(pts
 			(xy 83.82 104.14) (xy 99.06 104.14)
 		)
 		(stroke
@@ -3771,6 +3871,16 @@
 			(type default)
 		)
 		(uuid "1f49504d-22bc-4cbb-8c90-ae50605c3bb7")
+	)
+	(wire
+		(pts
+			(xy 165.1 73.66) (xy 177.8 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25824932-e0e8-4c6f-8991-1d2d211f02e5")
 	)
 	(wire
 		(pts
@@ -3854,6 +3964,36 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 69.85) (xy 105.41 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52a5ad0d-fce2-4699-9387-54f645293288")
+	)
+	(wire
+		(pts
+			(xy 165.1 83.82) (xy 177.8 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52c281b7-1e0c-41da-86cf-2d5f604355de")
+	)
+	(wire
+		(pts
+			(xy 158.75 73.66) (xy 165.1 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53915362-66d3-478d-8726-7d094b71bb14")
+	)
+	(wire
+		(pts
 			(xy 236.22 29.21) (xy 241.3 29.21)
 		)
 		(stroke
@@ -3894,6 +4034,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 121.92) (xy 177.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74df5b67-1ec4-4869-86b5-bf3366b6db6b")
+	)
+	(wire
+		(pts
 			(xy 99.06 109.22) (xy 105.41 109.22)
 		)
 		(stroke
@@ -3901,6 +4051,26 @@
 			(type default)
 		)
 		(uuid "85e23019-0934-4f4f-87c4-d2cdd8467487")
+	)
+	(wire
+		(pts
+			(xy 83.82 67.31) (xy 99.06 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f06794-a686-49b8-8738-365fd74ed92b")
+	)
+	(wire
+		(pts
+			(xy 99.06 67.31) (xy 105.41 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "894846d6-df4e-4f86-9968-9ace8ad6f251")
 	)
 	(wire
 		(pts
@@ -3924,6 +4094,36 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 81.28) (xy 177.8 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cfdefe1-6125-493c-bbb4-430abff233d8")
+	)
+	(wire
+		(pts
+			(xy 83.82 69.85) (xy 99.06 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a51b900f-a222-4683-aa6a-780fd250acb7")
+	)
+	(wire
+		(pts
+			(xy 158.75 121.92) (xy 165.1 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a76a21d0-c26c-41d3-b9f9-ed21447d9fbe")
+	)
+	(wire
+		(pts
 			(xy 127 52.07) (xy 132.08 52.07)
 		)
 		(stroke
@@ -3931,6 +4131,16 @@
 			(type default)
 		)
 		(uuid "aacf6b47-814c-43f8-98df-c8b4ec4f5986")
+	)
+	(wire
+		(pts
+			(xy 158.75 81.28) (xy 165.1 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b13a304f-0f41-4ef4-91de-e5bc1a9bb70d")
 	)
 	(wire
 		(pts
@@ -3974,6 +4184,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 71.12) (xy 165.1 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7320254-8d50-429e-81a7-af8f515c85d5")
+	)
+	(wire
+		(pts
 			(xy 99.06 99.06) (xy 105.41 99.06)
 		)
 		(stroke
@@ -3981,6 +4201,16 @@
 			(type default)
 		)
 		(uuid "c9282d2d-6908-4adf-99fa-242de507c3e8")
+	)
+	(wire
+		(pts
+			(xy 83.82 88.9) (xy 99.06 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce9a435b-2e54-4923-9511-da1c40eeeee2")
 	)
 	(wire
 		(pts
@@ -4011,6 +4241,122 @@
 			(type default)
 		)
 		(uuid "eac38d4a-e0de-4448-97b3-189da6b583bd")
+	)
+	(wire
+		(pts
+			(xy 99.06 88.9) (xy 105.41 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc023e4-b131-44d0-9061-b87505aec068")
+	)
+	(wire
+		(pts
+			(xy 165.1 71.12) (xy 177.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faddef65-67fa-48c1-8d7b-4d78a9f5c911")
+	)
+	(global_label "AUDIO_IN_BUFFER_LEFT"
+		(shape input)
+		(at 177.8 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17851c32-406a-4709-8d1a-78879e947934")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.6777 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "AUDIO_OUT_BUFFER_LEFT"
+		(shape output)
+		(at 177.8 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36de6325-80ec-4b27-ab5f-e38bccca2719")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 204.371 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "AUDIO_IN_BUFFER_RIGHT"
+		(shape input)
+		(at 177.8 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "70684e35-07c9-4940-992f-9a634ebf4004")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.8873 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "AUDIO_OUT_BUFFER_RIGHT"
+		(shape output)
+		(at 177.8 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b818b8be-00e8-454b-b1b3-1952caa15369")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.5806 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "POWER_JACK_PWR"
 		(shape output)
@@ -4127,6 +4473,7 @@
 		(uuid "13bfeda9-28d0-48ff-a3d2-41c9722d54a4")
 		(property "Reference" "J4"
 			(at 84.836 88.138 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4137,6 +4484,7 @@
 		)
 		(property "Value" "Conn_01x02_Socket"
 			(at 84.074 90.424 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4715,10 +5063,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "71b09424-1c9a-4848-82f1-997244a5d0b7")
 		(property "Reference" "J5"
-			(at 171.45 71.1199 0)
+			(at 169.926 64.008 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4729,7 +5076,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 171.45 73.6599 0)
+			(at 163.576 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4799,7 +5146,7 @@
 		(dnp no)
 		(uuid "7ad2df0e-0955-4520-92c7-5cc7ea2ba6a6")
 		(property "Reference" "J9"
-			(at 82.296 69.342 0)
+			(at 59.436 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4809,7 +5156,7 @@
 			)
 		)
 		(property "Value" "Conn_01x07_Socket"
-			(at 82.042 72.136 0)
+			(at 61.722 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4891,10 +5238,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7ed22095-d4ed-47bd-a7f8-5fe5ca558dac")
 		(property "Reference" "J1"
-			(at 171.45 110.4899 0)
+			(at 188.976 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4905,7 +5251,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06_Socket"
-			(at 171.45 113.0299 0)
+			(at 188.976 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5143,7 +5489,7 @@
 		(dnp no)
 		(uuid "93df5676-b279-4159-b32d-53e06b3347e6")
 		(property "Reference" "J2"
-			(at 82.042 62.484 0)
+			(at 98.806 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5153,7 +5499,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 81.788 65.024 0)
+			(at 98.552 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5223,6 +5569,7 @@
 		(uuid "a7e7c4c9-4eee-4955-9c66-628a98ab8144")
 		(property "Reference" "J8"
 			(at 84.582 94.742 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5233,6 +5580,7 @@
 		)
 		(property "Value" "Conn_01x05_Socket"
 			(at 84.328 97.028 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5308,10 +5656,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a90500a3-f844-4f9b-a2c0-efc786937d51")
 		(property "Reference" "J10"
-			(at 171.45 96.5199 0)
+			(at 189.992 95.758 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5322,7 +5669,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 171.45 99.0599 0)
+			(at 189.992 98.298 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5396,10 +5743,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "af443c66-7876-4f95-8c6c-ea6166b1b5a6")
 		(property "Reference" "J11"
-			(at 171.45 120.6499 0)
+			(at 155.194 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5410,7 +5756,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Socket"
-			(at 171.45 123.1899 0)
+			(at 155.194 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5553,10 +5899,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d11b33c3-15f7-41ab-82ef-be8d96393b18")
 		(property "Reference" "J6"
-			(at 171.45 81.2799 0)
+			(at 166.624 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5567,7 +5912,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 171.45 83.8199 0)
+			(at 159.512 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5659,7 +6004,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"
 			(at 229.87 28.194 0)
 			(hide yes)
 			(show_name no)
@@ -5720,10 +6065,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e5b087c2-1b93-4945-9d23-61bc97ef4004")
 		(property "Reference" "J7"
-			(at 171.45 87.6299 0)
+			(at 189.992 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5734,7 +6078,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 171.45 90.1699 0)
+			(at 189.992 89.408 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5880,6 +6224,52 @@
 			(project "DIYPedal_v2"
 				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 81.28 19.05)
+		(size 22.86 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c5848874-c6f4-45a7-a95d-9bcfdcda472a")
+		(property "Sheetname" "Audio Output Buffer"
+			(at 81.28 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio_Output_Buffer.kicad_sch"
+			(at 81.28 32.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58"
+					(page "4")
 				)
 			)
 		)

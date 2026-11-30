@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "97d17ebc-d1bf-4b83-b239-0b650343f6cf")
 	(paper "A4")
+	(title_block
+		(title "Kat Skratch")
+		(date "2026-11-30")
+	)
 	(lib_symbols
 		(symbol "Amplifier_Operational:MCP6004"
 			(pin_names
@@ -413,6 +417,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -758,6 +917,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -874,6 +1172,102 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "VIN"
+		(exclude_from_sim no)
+		(at 88.392 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6d02c489-b16d-4fd7-abc0-063a356e99cf")
+	)
+	(text "Vout"
+		(exclude_from_sim no)
+		(at 193.294 120.904 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "76ac1b07-f337-4c4f-806c-d1d55e099e2d")
+	)
+	(text "Audio in and out op-amp buffers\n"
+		(exclude_from_sim no)
+		(at 183.896 61.976 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7e677721-a90a-4f4e-8b11-5761979c0535")
+	)
+	(text "Decoupling capacitor\n"
+		(exclude_from_sim no)
+		(at 88.138 169.418 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9d5996eb-abcd-4e78-9c23-e7a36874455f")
+	)
+	(text "VIN"
+		(exclude_from_sim no)
+		(at 65.532 62.992 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "aec032dc-5045-4323-93fc-dbe7ebd34ece")
+	)
+	(text "V out"
+		(exclude_from_sim no)
+		(at 183.134 49.022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "afb78edd-63ca-441d-b97f-768aa5d56da7")
+	)
+	(text "VIN"
+		(exclude_from_sim no)
+		(at 64.516 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bca10dbe-943a-4221-a75f-448717c61cd6")
+	)
+	(text "V out"
+		(exclude_from_sim no)
+		(at 186.69 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e7ccf4f9-d79d-46f8-9bc6-9dd16a8dc2a1")
+	)
+	(text "Supresses high freq noise from power supply \n(not to damage IC/op-amp)"
+		(exclude_from_sim no)
+		(at 93.472 176.022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ed55ec56-1f6c-44ee-b66f-f25a22a6bed8")
+	)
+	(junction
+		(at 127 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c23063f-f543-461a-93f4-049462878a35")
+	)
 	(junction
 		(at 127 43.18)
 		(diameter 0)
@@ -881,16 +1275,84 @@
 		(uuid "134c979c-84d0-453f-b478-d3fe62ce143a")
 	)
 	(junction
-		(at 154.94 45.72)
+		(at 170.18 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8e87e670-c008-4c4f-8836-6db2af910d0f")
+		(uuid "16e2dd70-9eeb-42cd-97c2-b261396461a3")
+	)
+	(junction
+		(at 77.47 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3786d82b-bef7-4b73-8618-03271fdd91bf")
+	)
+	(junction
+		(at 120.65 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e79d55c-f4da-42a0-962e-1c503777d823")
+	)
+	(junction
+		(at 59.69 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4eef77f1-63cf-4350-965f-fb8db624b90e")
 	)
 	(junction
 		(at 102.87 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c5975331-ea09-46db-92d7-95f531b05e97")
+	)
+	(junction
+		(at 59.69 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5d65023-9db2-4f12-957e-f7a1e428f1a0")
+	)
+	(junction
+		(at 154.94 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c83065b5-bb8f-4309-af3f-35de6e50f322")
+	)
+	(junction
+		(at 102.87 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0d71e8c-6112-4ed7-ac26-c1881181f6a7")
+	)
+	(junction
+		(at 154.94 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d370960f-0dcf-4dab-833d-33d072e3790f")
+	)
+	(junction
+		(at 77.47 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9442729-1e9c-4264-bd09-2245f9b39557")
+	)
+	(wire
+		(pts
+			(xy 120.65 121.92) (xy 120.65 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b92b070-ff5e-4d20-8a8e-ff4666e3cca8")
+	)
+	(wire
+		(pts
+			(xy 154.94 149.86) (xy 158.75 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e07a7e4-50f2-4727-90ae-13681fe71ad0")
 	)
 	(wire
 		(pts
@@ -904,6 +1366,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 116.84) (xy 185.42 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b32f8b6-24a6-4795-ad42-1943799000ac")
+	)
+	(wire
+		(pts
+			(xy 77.47 158.75) (xy 77.47 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d8f9122-b8b9-48c0-b4ca-2ffd5950edf9")
+	)
+	(wire
+		(pts
 			(xy 88.9 67.31) (xy 88.9 43.18)
 		)
 		(stroke
@@ -911,6 +1393,16 @@
 			(type default)
 		)
 		(uuid "1ecb50fd-8e6b-4966-b441-c3b47ada1c19")
+	)
+	(wire
+		(pts
+			(xy 120.65 114.3) (xy 139.7 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2347ee63-901e-4094-aab5-8d31522a60dd")
 	)
 	(wire
 		(pts
@@ -924,6 +1416,56 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 158.75) (xy 135.89 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b6cfda0-ea11-4418-8b89-dd70d635349d")
+	)
+	(wire
+		(pts
+			(xy 91.44 158.75) (xy 91.44 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32646c8d-3b03-4ae2-ba6e-e8f95bfb19af")
+	)
+	(wire
+		(pts
+			(xy 134.62 82.55) (xy 134.62 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "333eec00-17cb-43a2-a532-e82d4ec433d0")
+	)
+	(wire
+		(pts
+			(xy 115.57 77.47) (xy 127 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33809805-3e4b-4a86-b037-53393860dce8")
+	)
+	(wire
+		(pts
+			(xy 154.94 80.01) (xy 173.99 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "370f445a-b8ea-4229-9ec3-3bb5516edf18")
+	)
+	(wire
+		(pts
 			(xy 134.62 48.26) (xy 134.62 55.88)
 		)
 		(stroke
@@ -931,6 +1473,26 @@
 			(type default)
 		)
 		(uuid "3845bb1f-4bde-4543-ac4e-dc0b7bb51fca")
+	)
+	(wire
+		(pts
+			(xy 139.7 119.38) (xy 139.7 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c9e8f8d-fb14-4689-ae19-f8e8f79645f0")
+	)
+	(wire
+		(pts
+			(xy 158.75 149.86) (xy 158.75 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d6fcaaa-c2f4-4718-98c4-2d8af5f08e03")
 	)
 	(wire
 		(pts
@@ -944,6 +1506,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 57.15) (xy 127 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e838a1e-b61b-4566-ad99-1905d4a0debb")
+	)
+	(wire
+		(pts
 			(xy 127 22.86) (xy 127 29.21)
 		)
 		(stroke
@@ -951,6 +1523,76 @@
 			(type default)
 		)
 		(uuid "691bd98f-e150-42af-8982-decd7d6d0961")
+	)
+	(wire
+		(pts
+			(xy 59.69 147.32) (xy 77.47 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69b137b9-9693-40ae-808e-ddfc18926b2b")
+	)
+	(wire
+		(pts
+			(xy 102.87 85.09) (xy 102.87 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74466267-733e-4f41-a1bb-bed080e8e210")
+	)
+	(wire
+		(pts
+			(xy 68.58 77.47) (xy 102.87 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75b63654-4796-44be-a843-c04cbb63d2d9")
+	)
+	(wire
+		(pts
+			(xy 127 71.12) (xy 127 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "762853e1-5e5a-4e1e-9753-80920c1c675d")
+	)
+	(wire
+		(pts
+			(xy 59.69 162.56) (xy 59.69 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e87aafe-4980-40c6-b259-cecda0d48682")
+	)
+	(wire
+		(pts
+			(xy 77.47 147.32) (xy 91.44 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "808c1b87-9724-46f8-a72f-c0fa31b0562a")
+	)
+	(wire
+		(pts
+			(xy 77.47 162.56) (xy 59.69 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "901553c5-37cf-4116-8297-cb64bdcd167b")
 	)
 	(wire
 		(pts
@@ -964,6 +1606,36 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 158.75) (xy 135.89 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a116f5f7-a14b-4cb4-8bad-abaa9e60efd6")
+	)
+	(wire
+		(pts
+			(xy 134.62 90.17) (xy 154.94 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2a354e4-98ee-4733-af76-d52b048140b7")
+	)
+	(wire
+		(pts
+			(xy 135.89 152.4) (xy 139.7 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a461c806-d753-433d-bec7-2ed8f4a52873")
+	)
+	(wire
+		(pts
 			(xy 115.57 43.18) (xy 127 43.18)
 		)
 		(stroke
@@ -971,6 +1643,16 @@
 			(type default)
 		)
 		(uuid "a66d3f3e-e457-4d7a-88e5-3fa95836c4bb")
+	)
+	(wire
+		(pts
+			(xy 170.18 124.46) (xy 170.18 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a680280e-3838-4ed8-90de-ba47c0635e79")
 	)
 	(wire
 		(pts
@@ -1004,6 +1686,66 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 137.16) (xy 59.69 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af79fde3-1668-49d7-9fa0-1e481ebefcfb")
+	)
+	(wire
+		(pts
+			(xy 139.7 82.55) (xy 134.62 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "affa44d4-1fdd-47e1-b1b6-e0372dbc4c5d")
+	)
+	(wire
+		(pts
+			(xy 127 147.32) (xy 127 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b002cb84-04de-40bc-856d-0db0641f6104")
+	)
+	(wire
+		(pts
+			(xy 102.87 77.47) (xy 110.49 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5a064dd-a9e9-455f-b21a-7d21c0f4ec95")
+	)
+	(wire
+		(pts
+			(xy 91.44 162.56) (xy 77.47 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c48b472a-7aa8-4cc1-bea9-bcce77b807d4")
+	)
+	(wire
+		(pts
+			(xy 154.94 90.17) (xy 154.94 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c54676bd-7efe-4592-8b9c-94af937c1507")
+	)
+	(wire
+		(pts
 			(xy 134.62 55.88) (xy 154.94 55.88)
 		)
 		(stroke
@@ -1011,6 +1753,46 @@
 			(type default)
 		)
 		(uuid "cd32bd95-d235-4ddc-8d2c-c4dbc1d25021")
+	)
+	(wire
+		(pts
+			(xy 110.49 114.3) (xy 120.65 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3672551-fb9d-4a48-94f0-954f5bc1db9c")
+	)
+	(wire
+		(pts
+			(xy 91.44 147.32) (xy 91.44 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d36ccc98-28f9-49a7-ae5f-afb581410258")
+	)
+	(wire
+		(pts
+			(xy 92.71 114.3) (xy 102.87 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d65277d5-3b1f-4609-80a6-eccd85f050d1")
+	)
+	(wire
+		(pts
+			(xy 139.7 124.46) (xy 170.18 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd6ef4a7-0153-4f59-af7d-2d20ccfbc91d")
 	)
 	(wire
 		(pts
@@ -1024,6 +1806,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 116.84) (xy 170.18 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e285dd77-63d9-4790-9af7-1c0ac2be5bc2")
+	)
+	(wire
+		(pts
 			(xy 139.7 48.26) (xy 134.62 48.26)
 		)
 		(stroke
@@ -1031,6 +1823,46 @@
 			(type default)
 		)
 		(uuid "e455a55b-f642-4513-9fe9-5a59dc4856ba")
+	)
+	(wire
+		(pts
+			(xy 77.47 147.32) (xy 77.47 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e834a7d3-4665-4644-b3b4-10438c5aae95")
+	)
+	(wire
+		(pts
+			(xy 127 77.47) (xy 139.7 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f41e3005-a185-4464-97d8-161920042439")
+	)
+	(wire
+		(pts
+			(xy 139.7 147.32) (xy 127 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcd86154-b24a-479c-8e5d-fab553c4b107")
+	)
+	(label "V_AUDIOBIAS"
+		(at 127 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c6a3181-b271-4342-b6dc-c420ef3800f7")
 	)
 	(label "V_AUDIOBIAS"
 		(at 127 22.86 180)
@@ -1041,6 +1873,16 @@
 			(justify right bottom)
 		)
 		(uuid "8fe32003-0401-40d7-81c1-39cf98eefee8")
+	)
+	(label "V_AUDIOBIAS"
+		(at 185.42 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "996a0534-be5b-445d-be47-6712175fa216")
 	)
 	(global_label "AUDIO_IN_BUFFER_LEFT"
 		(shape output)
@@ -1090,10 +1932,58 @@
 			)
 		)
 	)
+	(global_label "BYPASS_RIGHT_SEND"
+		(shape input)
+		(at 68.58 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb2952a5-f2f5-4aa0-99ef-ec115248153f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.1215 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "AUDIO_IN_BUFFER_RIGHT"
+		(shape output)
+		(at 173.99 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f54779db-2c63-4452-855f-cd192582bc07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.0773 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Amplifier_Operational:MCP6004")
-		(at 147.32 45.72 0)
-		(unit 4)
+		(at 147.32 116.84 0)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1101,9 +1991,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "10308e90-8b00-40bc-b8a2-58c3aa788c7e")
-		(property "Reference" "U3"
-			(at 147.32 35.56 0)
+		(uuid "0800687a-f95d-4464-828b-4be2579bbc8b")
+		(property "Reference" "U4"
+			(at 147.32 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1113,7 +2003,7 @@
 			)
 		)
 		(property "Value" "MCP6004"
-			(at 147.32 38.1 0)
+			(at 147.32 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1122,8 +2012,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 146.05 43.18 0)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 146.05 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1134,7 +2024,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
-			(at 148.59 40.64 0)
+			(at 148.59 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1145,7 +2035,7 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 147.32 45.72 0)
+			(at 147.32 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1155,53 +2045,53 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "ae744a75-e701-4afa-b971-f44f94f2cd8d")
-		)
-		(pin "14"
-			(uuid "767677bb-5379-47f0-a29e-5786d567c0fd")
+		(pin "10"
+			(uuid "d15d700f-819a-405f-9295-27a0ce43bdfc")
 		)
 		(pin "12"
-			(uuid "023f69cb-1420-4f49-b9b5-d9e15b5eaa1d")
+			(uuid "faeafcbf-e26b-498d-aca1-00acdb47f44f")
 		)
 		(pin "13"
-			(uuid "5831483d-9134-4bde-ba0c-d7a8ec9217b4")
+			(uuid "833c023c-b779-478f-bfb1-199c3e283935")
 		)
-		(pin "8"
-			(uuid "00b9e499-7a1f-4901-831d-dd5bb8f5aaba")
+		(pin "14"
+			(uuid "680d030b-73b2-4780-ad49-d4d0c6fc6294")
 		)
-		(pin "10"
-			(uuid "cc75b603-606a-4c9a-b4b6-b64b8fe461d9")
+		(pin "4"
+			(uuid "68bceaa2-869a-4436-9cb9-c795cccf4c77")
 		)
 		(pin "11"
-			(uuid "ac6b0a47-9a00-4fe2-bc8a-7f33f4cac90b")
+			(uuid "b2fae1e4-5b63-4383-abce-dda4c821878a")
 		)
 		(pin "9"
-			(uuid "86bfb45a-41b0-499e-bdf7-c2bde240065a")
-		)
-		(pin "5"
-			(uuid "271ffa89-daa7-46f9-9e5e-835a826acec5")
-		)
-		(pin "1"
-			(uuid "f45f06f7-0a92-48b3-8126-f308f52a845b")
-		)
-		(pin "3"
-			(uuid "2c690f2d-011f-4c10-80bd-2fa1ffbcd14f")
-		)
-		(pin "7"
-			(uuid "8c87c8a4-e56a-4f36-993a-cb53175df3ee")
-		)
-		(pin "6"
-			(uuid "cabe012d-b893-42f9-a10b-2e1c23b818f7")
+			(uuid "93586350-31f8-4f8b-a270-fe8776865bee")
 		)
 		(pin "2"
-			(uuid "40832887-1804-4583-9b1b-23b3da99736c")
+			(uuid "34bd880a-d9e1-4833-b5f0-c137daa58559")
+		)
+		(pin "1"
+			(uuid "87643a3b-5909-4b8d-be91-da96bad7a028")
+		)
+		(pin "3"
+			(uuid "43a9f07e-c9d4-4f3f-a332-db2c1cada291")
+		)
+		(pin "5"
+			(uuid "f3c4a198-aae7-4a6b-af32-080bbeb49d70")
+		)
+		(pin "6"
+			(uuid "bb4e4cc4-5663-4e0f-856e-f8a0f8a67e59")
+		)
+		(pin "7"
+			(uuid "326de435-986d-475f-a552-557feb79b751")
+		)
+		(pin "8"
+			(uuid "4488eb83-bb0d-40e5-92e2-f0ea3d4ba075")
 		)
 		(instances
 			(project "DIYPedal_v2"
 				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
-					(reference "U3")
-					(unit 4)
+					(reference "U4")
+					(unit 1)
 				)
 			)
 		)
@@ -1318,7 +2208,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 128.016 33.274 90)
 			(hide yes)
 			(show_name no)
@@ -1367,6 +2257,168 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 77.47 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39b61665-dada-49d6-9302-d2390328a346")
+		(property "Reference" "C5"
+			(at 81.28 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100NF"
+			(at 81.28 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.4352 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 77.47 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5c94142-4358-423a-8535-4f640ae50623")
+		)
+		(pin "2"
+			(uuid "222291eb-ab92-4ddf-b874-1e81c22ff93b")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 106.68 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3bc9bec9-30df-4abd-993d-74808275d1ed")
+		(property "Reference" "R3"
+			(at 106.68 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_US"
+			(at 106.68 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.934 113.284 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 106.68 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "41345e14-81b7-4f22-b641-01f40132213d")
+		)
+		(pin "1"
+			(uuid "6f3874be-49af-4fbd-beed-8521c0c12651")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 102.87 46.99 0)
 		(unit 1)
@@ -1400,7 +2452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 103.886 47.244 90)
 			(hide yes)
 			(show_name no)
@@ -1449,122 +2501,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:MCP6004")
-		(at 147.32 80.01 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "45be8e9b-90fd-405f-9bc8-410a3b6c21ef")
-		(property "Reference" "U3"
-			(at 147.32 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6004"
-			(at 147.32 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 146.05 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
-			(at 148.59 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 147.32 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "10"
-			(uuid "96149ce2-3213-4aff-af7e-58c5109fd7fa")
-		)
-		(pin "9"
-			(uuid "912f6830-3c22-4d67-912e-094264c7ff38")
-		)
-		(pin "8"
-			(uuid "8c81f908-70d5-4aa4-98c7-b6f10b7a4951")
-		)
-		(pin "7"
-			(uuid "3689f6f5-80d9-4248-8966-58763d73e2aa")
-		)
-		(pin "6"
-			(uuid "d673b273-af4a-4c0e-b752-116090dd6d91")
-		)
-		(pin "5"
-			(uuid "42bb79ec-cb61-4110-8f8e-578482ab49aa")
-		)
-		(pin "3"
-			(uuid "edd4e305-becc-442a-9b7b-a4b9ce0e54fe")
-		)
-		(pin "2"
-			(uuid "b77c4d99-0060-4f56-bd47-f56ef3846aa1")
-		)
-		(pin "1"
-			(uuid "d5edc240-4a38-449e-a9c8-00f5d6e2e4d4")
-		)
-		(pin "12"
-			(uuid "348c0ea6-f20f-49dd-a9d4-7c4265cdd0bc")
-		)
-		(pin "13"
-			(uuid "d4a50733-d2ae-4003-bb31-d6f409286a5d")
-		)
-		(pin "14"
-			(uuid "1dda33c1-0173-4adc-85a6-99b715d38f74")
-		)
-		(pin "4"
-			(uuid "bddda5c4-0361-4b68-848a-0172f637ceb1")
-		)
-		(pin "11"
-			(uuid "5ffede95-810c-44f4-ace0-cbada57efc04")
-		)
-		(instances
-			(project "DIYPedal_v2"
-				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
-					(reference "U3")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 113.03 43.18 90)
 		(unit 1)
@@ -1596,7 +2532,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 113.03 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -1645,8 +2581,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:MCP6004")
-		(at 147.32 116.84 0)
+		(lib_id "power:+5V")
+		(at 59.69 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1655,9 +2591,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9fd6f2a0-6a7c-49ad-be7b-ea391a32ea05")
-		(property "Reference" "U3"
-			(at 147.32 106.68 0)
+		(uuid "608334af-2990-4b2c-ba58-1a851bfa3495")
+		(property "Reference" "#PWR017"
+			(at 59.69 140.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1666,8 +2603,8 @@
 				)
 			)
 		)
-		(property "Value" "MCP6004"
-			(at 147.32 109.22 0)
+		(property "Value" "+5V"
+			(at 59.69 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1677,7 +2614,246 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 114.3 0)
+			(at 59.69 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 59.69 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "898c9aac-6b68-438a-a825-57c3c36775c6")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 102.87 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d2bcaeb-475c-442b-9fdd-4a7e219cc065")
+		(property "Reference" "R2"
+			(at 105.41 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2M"
+			(at 105.41 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 103.886 81.534 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 102.87 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0b4a5f6d-f947-4b74-badb-858c9594a06f")
+		)
+		(pin "1"
+			(uuid "3b2ecf44-2683-409a-8bd5-2c2b4daa6d71")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "701177b8-2145-4394-95b1-0f6dc7d1646d")
+		(property "Reference" "#PWR013"
+			(at 102.87 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51cac3fb-e0f4-4628-8b56-3247f045fa74")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6004")
+		(at 62.23 154.94 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97109817-9c34-4a1f-9820-0c89647918be")
+		(property "Reference" "U4"
+			(at 60.96 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP6004"
+			(at 60.96 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1688,7 +2864,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
-			(at 148.59 111.76 0)
+			(at 63.5 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1699,7 +2875,7 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 147.32 116.84 0)
+			(at 62.23 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1709,52 +2885,680 @@
 				)
 			)
 		)
+		(pin "10"
+			(uuid "d15d700f-819a-405f-9295-27a0ce43bdfc")
+		)
 		(pin "12"
-			(uuid "e79c666e-d974-4640-8d64-53a11a444edc")
+			(uuid "faeafcbf-e26b-498d-aca1-00acdb47f44f")
 		)
 		(pin "13"
-			(uuid "370ee18c-8e6a-427f-9364-e214d99fa4d8")
-		)
-		(pin "4"
-			(uuid "cde8553a-fa77-4b96-b589-67a3f51ed67a")
+			(uuid "833c023c-b779-478f-bfb1-199c3e283935")
 		)
 		(pin "14"
-			(uuid "bbbb90b9-6481-4eef-8281-2450d65dddf0")
+			(uuid "680d030b-73b2-4780-ad49-d4d0c6fc6294")
 		)
-		(pin "10"
-			(uuid "08722880-b429-4603-926e-cfc5c2b456d7")
-		)
-		(pin "9"
-			(uuid "3c0ef193-15b8-4677-b646-4d98074a414f")
+		(pin "4"
+			(uuid "68bceaa2-869a-4436-9cb9-c795cccf4c77")
 		)
 		(pin "11"
-			(uuid "0a50a9ef-54aa-4049-a881-51999da7f2be")
+			(uuid "b2fae1e4-5b63-4383-abce-dda4c821878a")
 		)
-		(pin "5"
-			(uuid "0672c494-ba8c-47a1-b399-f930ba90110e")
-		)
-		(pin "6"
-			(uuid "e83b746a-6ce3-4a09-a0e7-784e3a111e49")
-		)
-		(pin "7"
-			(uuid "cef068ca-988f-49c4-903e-dd442a2637fd")
-		)
-		(pin "8"
-			(uuid "f0c28ec6-71d7-41c2-b844-7c6fdf358a9d")
-		)
-		(pin "3"
-			(uuid "c6e19f0e-d7e7-4987-aeb3-bc566fdf5e01")
+		(pin "9"
+			(uuid "93586350-31f8-4f8b-a270-fe8776865bee")
 		)
 		(pin "2"
-			(uuid "31da5cf6-9a1e-45b7-961c-6abc5663c70d")
+			(uuid "34bd880a-d9e1-4833-b5f0-c137daa58559")
 		)
 		(pin "1"
-			(uuid "67adf51b-7e83-4230-8332-7e600b0887e2")
+			(uuid "87643a3b-5909-4b8d-be91-da96bad7a028")
+		)
+		(pin "3"
+			(uuid "43a9f07e-c9d4-4f3f-a332-db2c1cada291")
+		)
+		(pin "5"
+			(uuid "f3c4a198-aae7-4a6b-af32-080bbeb49d70")
+		)
+		(pin "6"
+			(uuid "bb4e4cc4-5663-4e0f-856e-f8a0f8a67e59")
+		)
+		(pin "7"
+			(uuid "326de435-986d-475f-a552-557feb79b751")
+		)
+		(pin "8"
+			(uuid "4488eb83-bb0d-40e5-92e2-f0ea3d4ba075")
 		)
 		(instances
 			(project "DIYPedal_v2"
 				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
-					(reference "U3")
+					(reference "U4")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 59.69 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9eed497d-24b3-4c56-b0d6-145843cbb204")
+		(property "Reference" "#PWR018"
+			(at 59.69 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 59.69 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 59.69 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57dd1b9e-f164-472d-9fde-832931bf09d3")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 120.65 118.11 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a14f1cd2-7d8c-488d-9386-5c24e022dba3")
+		(property "Reference" "R6"
+			(at 123.19 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "R_US"
+			(at 123.19 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.634 117.856 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 120.65 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "84804a2e-54a8-4614-9821-6c142cd8cb9a")
+		)
+		(pin "1"
+			(uuid "736bed03-963d-42a3-9a45-ac0594c1b88a")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 113.03 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a47f2e12-cf4e-46ec-88d7-635e45f9e72c")
+		(property "Reference" "C8"
+			(at 113.03 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10UF"
+			(at 113.03 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 113.03 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 123.19 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e690567d-30db-4b6b-af55-205d4d0b2542")
+		)
+		(pin "1"
+			(uuid "ae6cc3c1-297c-442d-a59b-a7f03eea021c")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6004")
+		(at 147.32 45.72 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bae47cde-41ff-43d2-b679-fecdeb60b984")
+		(property "Reference" "U4"
+			(at 147.32 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP6004"
+			(at 147.32 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 146.05 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+			(at 148.59 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "d15d700f-819a-405f-9295-27a0ce43bdfc")
+		)
+		(pin "12"
+			(uuid "faeafcbf-e26b-498d-aca1-00acdb47f44f")
+		)
+		(pin "13"
+			(uuid "833c023c-b779-478f-bfb1-199c3e283935")
+		)
+		(pin "14"
+			(uuid "680d030b-73b2-4780-ad49-d4d0c6fc6294")
+		)
+		(pin "4"
+			(uuid "68bceaa2-869a-4436-9cb9-c795cccf4c77")
+		)
+		(pin "11"
+			(uuid "b2fae1e4-5b63-4383-abce-dda4c821878a")
+		)
+		(pin "9"
+			(uuid "93586350-31f8-4f8b-a270-fe8776865bee")
+		)
+		(pin "2"
+			(uuid "34bd880a-d9e1-4833-b5f0-c137daa58559")
+		)
+		(pin "1"
+			(uuid "87643a3b-5909-4b8d-be91-da96bad7a028")
+		)
+		(pin "3"
+			(uuid "43a9f07e-c9d4-4f3f-a332-db2c1cada291")
+		)
+		(pin "5"
+			(uuid "f3c4a198-aae7-4a6b-af32-080bbeb49d70")
+		)
+		(pin "6"
+			(uuid "bb4e4cc4-5663-4e0f-856e-f8a0f8a67e59")
+		)
+		(pin "7"
+			(uuid "326de435-986d-475f-a552-557feb79b751")
+		)
+		(pin "8"
+			(uuid "4488eb83-bb0d-40e5-92e2-f0ea3d4ba075")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "U4")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bdacf8d3-8829-43a7-89e9-a5b93c386a30")
+		(property "Reference" "#PWR015"
+			(at 120.65 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d580dac-10ea-48b3-be20-798d5be8bae9")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6004")
+		(at 147.32 80.01 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6bc95c8-98c1-4e59-ac75-2aed66040d56")
+		(property "Reference" "U4"
+			(at 147.32 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP6004"
+			(at 147.32 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 146.05 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+			(at 148.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 147.32 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "d15d700f-819a-405f-9295-27a0ce43bdfc")
+		)
+		(pin "12"
+			(uuid "faeafcbf-e26b-498d-aca1-00acdb47f44f")
+		)
+		(pin "13"
+			(uuid "833c023c-b779-478f-bfb1-199c3e283935")
+		)
+		(pin "14"
+			(uuid "680d030b-73b2-4780-ad49-d4d0c6fc6294")
+		)
+		(pin "4"
+			(uuid "68bceaa2-869a-4436-9cb9-c795cccf4c77")
+		)
+		(pin "11"
+			(uuid "b2fae1e4-5b63-4383-abce-dda4c821878a")
+		)
+		(pin "9"
+			(uuid "93586350-31f8-4f8b-a270-fe8776865bee")
+		)
+		(pin "2"
+			(uuid "34bd880a-d9e1-4833-b5f0-c137daa58559")
+		)
+		(pin "1"
+			(uuid "87643a3b-5909-4b8d-be91-da96bad7a028")
+		)
+		(pin "3"
+			(uuid "43a9f07e-c9d4-4f3f-a332-db2c1cada291")
+		)
+		(pin "5"
+			(uuid "f3c4a198-aae7-4a6b-af32-080bbeb49d70")
+		)
+		(pin "6"
+			(uuid "bb4e4cc4-5663-4e0f-856e-f8a0f8a67e59")
+		)
+		(pin "7"
+			(uuid "326de435-986d-475f-a552-557feb79b751")
+		)
+		(pin "8"
+			(uuid "4488eb83-bb0d-40e5-92e2-f0ea3d4ba075")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "U4")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 92.71 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d642c04c-07ef-4d2b-9820-c94e82acb5ac")
+		(property "Reference" "#PWR014"
+			(at 92.71 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 92.71 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 92.71 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1131d6a0-c066-4897-86ee-e614c15bfcfe")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -1771,8 +3575,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d9cc2325-9918-49f1-b617-ffc340f320de")
-		(property "Reference" "U3"
+		(uuid "db3ab003-ee26-4e53-bff8-f6afbf9c943d")
+		(property "Reference" "U4"
 			(at 147.32 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,7 +3596,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 146.05 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -1826,52 +3630,294 @@
 			)
 		)
 		(pin "10"
-			(uuid "065c5d2a-2717-4fdc-80a6-ad5816b14102")
-		)
-		(pin "9"
-			(uuid "2d303934-35cf-4e01-875c-f903ad66a33a")
-		)
-		(pin "8"
-			(uuid "1d503c5e-4ed8-4c49-8a62-985f1c8ebf07")
-		)
-		(pin "7"
-			(uuid "6f8d641f-41c3-47fa-b0d5-ed42681cd64a")
-		)
-		(pin "6"
-			(uuid "fb60b7d7-76fd-43b1-91ff-86b196d0bce9")
-		)
-		(pin "1"
-			(uuid "3f673d45-65cc-437b-8075-5cd2054089cc")
-		)
-		(pin "2"
-			(uuid "6e64fe84-b69d-4487-a373-75e27dc2bf55")
-		)
-		(pin "3"
-			(uuid "3bba27c5-2ace-4a2f-926b-edc1d56b2647")
-		)
-		(pin "5"
-			(uuid "662778cb-9765-4155-b4ed-b573f1f0767d")
-		)
-		(pin "11"
-			(uuid "1ab77bd3-a550-4aae-b225-6100484949e7")
+			(uuid "d15d700f-819a-405f-9295-27a0ce43bdfc")
 		)
 		(pin "12"
-			(uuid "90bfb356-daf1-4f9a-b5d9-67e47daf2017")
+			(uuid "faeafcbf-e26b-498d-aca1-00acdb47f44f")
 		)
 		(pin "13"
-			(uuid "cb096013-d323-4bdf-9720-a014d8896ec3")
+			(uuid "833c023c-b779-478f-bfb1-199c3e283935")
 		)
 		(pin "14"
-			(uuid "a673885d-5720-4537-b4c8-7a03b6910f49")
+			(uuid "680d030b-73b2-4780-ad49-d4d0c6fc6294")
 		)
 		(pin "4"
-			(uuid "7674ecfc-94a7-47f1-afc0-8c804952f16a")
+			(uuid "68bceaa2-869a-4436-9cb9-c795cccf4c77")
+		)
+		(pin "11"
+			(uuid "b2fae1e4-5b63-4383-abce-dda4c821878a")
+		)
+		(pin "9"
+			(uuid "93586350-31f8-4f8b-a270-fe8776865bee")
+		)
+		(pin "2"
+			(uuid "34bd880a-d9e1-4833-b5f0-c137daa58559")
+		)
+		(pin "1"
+			(uuid "87643a3b-5909-4b8d-be91-da96bad7a028")
+		)
+		(pin "3"
+			(uuid "43a9f07e-c9d4-4f3f-a332-db2c1cada291")
+		)
+		(pin "5"
+			(uuid "f3c4a198-aae7-4a6b-af32-080bbeb49d70")
+		)
+		(pin "6"
+			(uuid "bb4e4cc4-5663-4e0f-856e-f8a0f8a67e59")
+		)
+		(pin "7"
+			(uuid "326de435-986d-475f-a552-557feb79b751")
+		)
+		(pin "8"
+			(uuid "4488eb83-bb0d-40e5-92e2-f0ea3d4ba075")
 		)
 		(instances
 			(project "DIYPedal_v2"
 				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
-					(reference "U3")
+					(reference "U4")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 91.44 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e44b2d06-2de4-4771-9793-58a281cfc04b")
+		(property "Reference" "C6"
+			(at 95.25 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100NF"
+			(at 95.25 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 92.4052 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 91.44 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c18a1c9-96ce-48f8-a347-d6d6c9315e20")
+		)
+		(pin "2"
+			(uuid "d84af4ef-de29-46c0-aa00-2608ce12132f")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 127 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ebce3162-8fba-45a8-82d1-cbeaf3308579")
+		(property "Reference" "R5"
+			(at 129.54 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2M"
+			(at 129.54 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 128.016 67.564 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 127 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7bfe6b7-0945-416f-82eb-d2bea3323969")
+		)
+		(pin "2"
+			(uuid "3dc2cee5-d0d0-487a-98e2-4671c8bb1bd1")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 127 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2a29066-f8c1-4fee-8174-261826b86101")
+		(property "Reference" "#PWR016"
+			(at 127 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 127 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 127 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "850f6d31-0fcb-4285-a7da-8ce39c35d31c")
+		)
+		(instances
+			(project "DIYPedal_v2"
+				(path "/ead8f530-b67d-4b40-a458-ec37adef4c58/1deb0fb9-e00d-4bb0-a294-d17d703b3f9d"
+					(reference "#PWR016")
+					(unit 1)
 				)
 			)
 		)

@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "30ca2444-eea1-4899-b974-593d39b552ee")
 	(paper "A4")
+	(title_block
+		(title "Kat Skratch")
+		(date "2026-11-30")
+	)
 	(lib_symbols
 		(symbol "Device:C_Small"
 			(pin_numbers
@@ -1363,7 +1367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 86.36 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1445,7 +1449,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 124.46 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1525,7 +1529,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 72.39 83.185 0)
 			(hide yes)
 			(show_name no)
@@ -1536,7 +1540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
+		(property "Datasheet" ""
 			(at 72.39 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1841,7 +1845,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 106.68 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2001,7 +2005,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 165.1 90.17 0)
 			(hide yes)
 			(show_name no)
